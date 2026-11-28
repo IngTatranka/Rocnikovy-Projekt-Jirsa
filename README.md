@@ -18,6 +18,14 @@ Chtěl bych vytvořit zhruba 150V z 9V baterii. Pokud se mi povede toto splnit m
 # Součástky
 22n/630V svitkový kondenzátor polypropylen
 Univerzální DPS deska RM=2,54mm 18x30cm vrtaná
+1N5408 dioda uni 1000V/3A
+NE555P časovač
+DIP8 patice obyčejná
+2N7000 MOSFET N-FET 60V/0,35A TO92
+1n/50V keramický kondenzátor
+Rezistor 1K
+Rezistor 470K
+rezistor 1M
 
 # Jak to funguje? + schéma
 
@@ -25,8 +33,10 @@ Univerzální DPS deska RM=2,54mm 18x30cm vrtaná
 
 
 # Problém
-objednal jsem pomalé diody na vysokofrekvenční obvod
-
+1. **objednal jsem pomalé diody na vysokofrekvenční obvod**
+   řešení je, že buď seženu rychlé diody/schottkyho nebo zmenším frekvenci z asi 25KHz na 1500Hz, aby dioda stíhala
+   
+   
 
 cíl/zadání, postup řešení/myšlenkovou mapu/diagramy/bloková schémata, schéma zapojení, tabulky, grafy, fotografie/printscreeny
 
