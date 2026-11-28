@@ -1,5 +1,5 @@
 # Násobič napětí z 9V baterie
-**Autor: Jirsa Tomáš
+Autor: Jirsa Tomáš
 
 # Úvaha a cíl
 
@@ -27,7 +27,7 @@ Rezistor 1K
 Rezistor 470K
 rezistor 1M
 
-# Jak to funguje? + schéma
+# Jak to funguje?
 
 
 
@@ -36,6 +36,7 @@ rezistor 1M
 1. **objednal jsem pomalé diody na vysokofrekvenční obvod**
    řešení je, že buď seženu rychlé diody/schottkyho nebo zmenším frekvenci z asi 25KHz na 1500Hz, aby dioda stíhala
    
+2. Voltmetr má 10M ohm. Náš zdroj je velice ale velice měkký a tedy při pouhém měření voltmetrem je výsledné napětí menší než na prázdno. Řešení je větší FREKVENCE 60Khz, s kterou lineárně roste tvrdost. Frekvenci mně blokuje bod 1.
    
 
 cíl/zadání, postup řešení/myšlenkovou mapu/diagramy/bloková schémata, schéma zapojení, tabulky, grafy, fotografie/printscreeny
