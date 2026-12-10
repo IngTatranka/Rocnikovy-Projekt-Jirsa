@@ -39,7 +39,7 @@ rezistor 1M
 # Jak to funguje?
 Oscilátor generuje obdélníkový signál s amplitudou přibližně 7,5 V. Signál musí být proměnný, jinak by kondenzátory nefungovaly. MOSFET zapojený jako invertor vytváří z tohoto signálu signál s opačnou amlitudou. Když je strana kondenzátoru u budiče v "nule", kondenzátor se nabije přes diodu z předchozího uzlu. Když budič přejde do "+9V", napětí uzlu se zvýší o 9V a náboj se přes další diodu předá do následujícího stupně. Diody fungují jako jednosměrné ventily a zabraňují zpětnému vybíjení. Každý stupeň tak zvýší napětí přibližně o asi 8V a výstupní napětí by teoreticky mělo být 147V +-15%.
 
-Obrázek "schema_pozice_1" a "schema_pozice_2" ukazuje dvě polohy proudění proudu přes invertor (budič) a přímo z generátoru signálu.
+Obrázek "schema_pozice_1" a "schema_pozice_2" ukazuje dvě polohy proudění proudu přes invertor (budič) a přímo z generátoru signálu. Jsou to screenshoty z simulátoru.
 
 
 
