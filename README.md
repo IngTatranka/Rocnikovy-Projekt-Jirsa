@@ -66,3 +66,4 @@ soubor "falstad_kod_schema.txt" lze importovat do programu [https://www.falstad.
 https://www.falstad.com/circuit/
 https://www.youtube.com/watch?v=4alV5LzHLE4
 https://www.hadex.cz/
+https://www.falstad.com/s.py?s=U3CMQ4
