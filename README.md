@@ -60,10 +60,13 @@ soubor "falstad_kod_schema.txt" lze importovat do programu [https://www.falstad.
 
 # Citace
 
+FALSTAD, Paul. Circuit Simulator Applet [online]. [cit. 2026-12-15]. Dostupné z: [https://www.falstad.com/circuit/](https://www.falstad.com/circuit/)
 
+Let's build a voltage multiplier!. YouTube [online]. Autor: Ben Eater. 4. 2. 2023. [cit. 2026-12-15]. Dostupné z: [https://www.youtube.com/watch?v=4alV5LzHLE4](https://www.youtube.com/watch?v=4alV5LzHLE4)
 
+HADEX: elektronické součástky [online]. [cit. 2026-12-15]. Dostupné z: [https://www.hadex.cz/](https://www.hadex.cz/)
 
-https://www.falstad.com/circuit/
-https://www.youtube.com/watch?v=4alV5LzHLE4
-https://www.hadex.cz/
-https://www.falstad.com/s.py?s=U3CMQ4
+ANTHROPIC. Claude San Francisco: Anthropic, 2026 [cit. 2026-12-15]. Použito pro tvorbu a kontrolu schémat. Dostupné z: [https://claude.ai/](https://claude.ai/)
+
+GOOGLE. Gemini. [cit. 2026-12-15]. Použito pro pomocné výpočty. Dostupné z: [https://gemini.google.com/](https://gemini.google.com/)
+
