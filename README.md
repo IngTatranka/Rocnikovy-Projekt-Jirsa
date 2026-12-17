@@ -70,3 +70,4 @@ soubor "falstad_kod_schema.txt" lze importovat do programu [https://www.falstad.
 
 [5]GOOGLE. Gemini. [cit. 2026-12-15]. Použito pro pomocné výpočty. Dostupné z: [https://gemini.google.com/](https://gemini.google.com/)
 
+[6]GITHUB, INC. GitHub. Online. © 2026. [cit. 2026-12-15] Dostupné z: [https://github.com/](https://github.com/).
