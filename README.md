@@ -57,7 +57,7 @@ Zjistil jsem, že na konci diody je 52,4V což by zhruba odpovídalo počítaný
 # Doplnění 
 
 soubor "falstad_kod_schema.txt" lze importovat do programu [https://www.falstad.com/circuit/](https://www.falstad.com/circuit/) a zkusit tím teorii přiložil jsem i přímo odkaz na zapojení (nevím jestli bude fungovat dlouhodobě)
-
+odkaz na simulátor: [https://www.falstad.com/s.py?s=oofTxT](https://www.falstad.com/s.py?s=oofTxT)
 # Citace
 
 [1]FALSTAD, Paul. Circuit Simulator Applet. Online. [cit. 2026-12-15]. Dostupné z: [https://www.falstad.com/circuit/](https://www.falstad.com/circuit/)
