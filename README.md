@@ -60,13 +60,13 @@ soubor "falstad_kod_schema.txt" lze importovat do programu [https://www.falstad.
 
 # Citace
 
-FALSTAD, Paul. Circuit Simulator Applet [online]. [cit. 2026-12-15]. Dostupné z: [https://www.falstad.com/circuit/](https://www.falstad.com/circuit/)
+[1]FALSTAD, Paul. Circuit Simulator Applet. Online. [cit. 2026-12-15]. Dostupné z: [https://www.falstad.com/circuit/](https://www.falstad.com/circuit/)
 
-Let's build a voltage multiplier!. YouTube [online]. Autor: Ben Eater. 4. 2. 2023. [cit. 2026-12-15]. Dostupné z: [https://www.youtube.com/watch?v=4alV5LzHLE4](https://www.youtube.com/watch?v=4alV5LzHLE4)
+[2]Let's build a voltage multiplier!. YouTube. Online. Autor: Ben Eater. 4. 2. 2023. [cit. 2026-12-15]. Dostupné z: [https://www.youtube.com/watch?v=4alV5LzHLE4](https://www.youtube.com/watch?v=4alV5LzHLE4)
 
-HADEX: elektronické součástky [online]. [cit. 2026-12-15]. Dostupné z: [https://www.hadex.cz/](https://www.hadex.cz/)
+[3]HADEX: elektronické součástky. Online. [cit. 2026-12-15]. Dostupné z: [https://www.hadex.cz/](https://www.hadex.cz/)
 
-ANTHROPIC. Claude San Francisco: Anthropic, 2026 [cit. 2026-12-15]. Použito pro tvorbu a kontrolu schémat. Dostupné z: [https://claude.ai/](https://claude.ai/)
+[4]ANTHROPIC. Claude San Francisco: Anthropic, 2026 [cit. 2026-12-15]. Použito pro tvorbu a kontrolu schémat. Dostupné z: [https://claude.ai/](https://claude.ai/)
 
-GOOGLE. Gemini. [cit. 2026-12-15]. Použito pro pomocné výpočty. Dostupné z: [https://gemini.google.com/](https://gemini.google.com/)
+[5]GOOGLE. Gemini. [cit. 2026-12-15]. Použito pro pomocné výpočty. Dostupné z: [https://gemini.google.com/](https://gemini.google.com/)
 
