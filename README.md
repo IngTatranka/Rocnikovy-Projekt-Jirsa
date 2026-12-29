@@ -80,13 +80,15 @@ Fotky schémat se nacházejí ve složce „SCHÉMATA"
 
 **(changelog 1.1 29.12.2026)**
 
-- zvětšení stupně násobení z 6 na 13 a měřil napění na 13. stupní jako finální (100,9V). Pro projekt je to pouze pro lepší pochopení, stále je hlavní cíl měření a demonstrace na 6. stupni.
-- nový měřící přístroj jako voltmetr
+- zvětšení stupně násobení z 6 na 13 a měřil napění na 13. stupní jako maximální (100,9V). Pro projekt je to pouze pro lepší pochopení, stále je hlavní cíl měření a demonstrace na 6. stupni.
+- nový měřící přístroj ve funkci voltmetru
 - graf postupného zvětšování napětí na závislosti na stupních
-- veliké zlepšení přehlednosti nahraných souborů
+- veliké zlepšení přehlednosti nahraných fotek a souborů
 - znovunafocení fotek pro aktuálnější zapojení
-- úprava README podle nových hodnot
-- veliké zlepšení README akupunktury
+- menší úpravy README podle nových hodnot
+- veliké zlepšení README formátování
+- doplnění popisků a vysvětlivek pro přehlednost
+- doplnění závěru
 
 
 # Citace
