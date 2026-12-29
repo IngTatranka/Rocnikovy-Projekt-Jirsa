@@ -21,7 +21,7 @@ Cílem je se zlepšit v navrhování schémat, čtení schémat, zapojení podle
 # Součástky
 
 - 22n/630V svitkový kondenzátor polypropylen
-- breadboard
+- Breadboard
 - 1N5408 dioda uni 1000V/3A
 - NE555P časovač
 - 2N7000 MOSFET N-FET 60V/0,35A TO92
@@ -55,7 +55,7 @@ Obrázek "schema_pozice_1" a "schema_pozice_2" ukazuje dvě polohy proudění pr
 
 Změřím v praxi zapojení. Obvod nechám běžet několik sekund a poté voltmetrem změřím výstupní napětí na 6. stupni a na 13..
 
-Zjistil jsem, že na konci diody na 6. stupni je 51V a na 13. stupni 100,9V což by zhruba odpovídalo počítaným ztrátam a přitom každá jeden kondenzátor obvodu přidá zhruba 7-8V viz graf.
+Zjistil jsem, že na konci diody na 6. stupni je 51V a na 13. stupni 100,9V což by zhruba odpovídalo počítaným ztrátám a přitom každá jeden kondenzátor obvodu přidá zhruba 7-8V viz graf.
 
 - na 13. stupni je 100,9V
 - na 11. stupni je 87V
