@@ -3,7 +3,7 @@ Autor: Jirsa Tomáš
 
 # Úvaha a cíl
 
-**V tomto projektu chci ověřit teorii v simulátoru a postavit vlastní obvod a změřit jeho výstupní hodnoty**
+**V tomto projektu chci ověřit teorii v simulátoru a postavit vlastní obvod a změřit jeho výstupní hodnoty.**
 Chtěl bych vytvořit zhruba 60V na 6. stupni (a dodatečně jako experiment na 12. až 13. stupni 100V) z 9V baterie pomocí obvodu zvaného Cockcroft-Waltonův násobič s invertorem.
 Cílem je se zlepšit v navrhování schémat, čtení schémat, zapojení podle schématu, práce se simulátorem a měření.
 
