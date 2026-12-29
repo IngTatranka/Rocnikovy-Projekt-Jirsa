@@ -30,6 +30,9 @@ Cílem je se zlepšit v navrhování schémat, čtení schémat, zapojení podle
 - Rezistor 470K
 - Multimetr ve funkci voltmetru
   
+# Schéma
+
+
 
 # Jak to funguje?
 Oscilátor generuje obdélníkový signál s amplitudou přibližně 7,5 V. Signál musí být proměnný, jinak by kondenzátory nefungovaly. MOSFET zapojený jako invertor vytváří z tohoto signálu signál s opačnou amlitudou. Když je strana kondenzátoru u budiče v "nule", kondenzátor se nabije přes diodu z předchozího uzlu. Když budič přejde do "+9V", napětí uzlu se zvýší o 9V a náboj se přes další diodu předá do následujícího stupně. Diody fungují jako jednosměrné ventily a zabraňují zpětnému vybíjení. Každý stupeň tak zvýší napětí přibližně o asi 8V a výstupní napětí by teoreticky mělo být 50V-60V.
@@ -64,6 +67,8 @@ Zjistil jsem, že na konci diody na 6. stupni je 51V což by zhruba odpovídalo 
 - na 1. stupni je 12,2V
 - na 0. stupni je 8,5V
 
+![Graf porovnání](GRAF_porovnání.png)
+
 Mezi 0. a 1. není ale skok 8V podle předpokladu. Je tam 12,2V v realitě, ale v simulátoru 17,7V. Simulátor nepočítal s nepřímo úměrným zvětšování hodnoty napětí.
 
 
@@ -77,6 +82,8 @@ v složce „MĚŘENÍ" jsou fotky z měření každého stupně po 7. a poté 9
 - fotky se jmenují X_Y přičemž X je kolikátý je to stupeň a Y je naměřená hodnota ve V. Je to pro kontrolu a utvoření grafu.
 
 Fotky schémat se nacházejí ve složce „SCHÉMATA"
+
+Doporučuji si projít všechny přiložené soubory
 
 
 # Úpravy 
