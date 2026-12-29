@@ -71,6 +71,7 @@ Zjistil jsem, že na konci diody na 6. stupni je 51V a na 13. stupni 100,9V což
 
 ![Graf porovnání](GRAF_porovnání.png)
 ![13_101V](13_101V.jpeg)
+![Zapojení přídavek](Zapojení%2Bpřídavek.jpeg)
 
 **Mezi 0. a 1. není ale skok 8V podle předpokladu. Je tam 12,2V v realitě, ale v simulátoru 17,7V. Simulátor nepočítal s nepřímo úměrným zvětšování hodnoty napětí.**
 
