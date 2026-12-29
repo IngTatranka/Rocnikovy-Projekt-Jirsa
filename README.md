@@ -48,7 +48,7 @@ Obrázek "schema_pozice_1" a "schema_pozice_2" ukazuje dvě polohy proudění pr
 
 Změřím v praxi zapojení. Obvod nechám běžet několik sekund a poté voltmetrem změřím výstupní napětí na 6. stupni a na 13..
 
-Zjistil jsem, že na konci diody na 6. stupni je 51V což by zhruba odpovídalo počítaným ztrátam a přitom každá jeden kondenzátor obvodu přidá zhruba 8V viz graf.
+Zjistil jsem, že na konci diody na 6. stupni je 51V což by zhruba odpovídalo počítaným ztrátam a přitom každá jeden kondenzátor obvodu přidá zhruba 7-8V viz graf.
 
 - na 13. stupni je 100,9V
 - na 11. stupni je 87V
@@ -64,7 +64,7 @@ Zjistil jsem, že na konci diody na 6. stupni je 51V což by zhruba odpovídalo 
 
 Mezi 0. a 1. není ale skok 8V podle předpokladu.
 
-
+![Graf předpoklad](Graf%20Předpoklad.png)
 
 # Doplnění 
 
