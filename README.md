@@ -64,7 +64,7 @@ Zjistil jsem, že na konci diody na 6. stupni je 51V což by zhruba odpovídalo 
 
 Mezi 0. a 1. není ale skok 8V podle předpokladu.
 
-![Graf](Graf.png)
+
 
 # Doplnění 
 
