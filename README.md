@@ -47,7 +47,7 @@ Obrázek "schema_pozice_1" a "schema_pozice_2" ukazuje dvě polohy proudění pr
  - řešení je, že buď seženu rychlé diody/schottkyho nebo zmenším frekvenci z asi 25KHz na 1500Hz, aby dioda stíhala vypínat a zapínat.
    
    
-3. Voltmetr má 10M ohm. Náš zdroj je velice, ale velice měkký a tedy při pouhém měření voltmetrem je výsledné napětí menší než naprázdno.
+2. Voltmetr má 10M ohm. Náš zdroj je velice, ale velice měkký a tedy při pouhém měření voltmetrem je výsledné napětí menší než naprázdno.
 - Řešení je větší FREKVENCE asi 60Khz, s kterou lineárně roste tvrdost. Frekvenci mně blokuje problém 1.
    
 
