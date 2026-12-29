@@ -32,13 +32,15 @@ Cílem je se zlepšit v navrhování schémat, čtení schémat, zapojení podle
   
 # Schéma
 
-
+![Schéma_papír](SCHÉMATA/Schéma_papír.png)
 
 # Jak to funguje?
 Oscilátor generuje obdélníkový signál s amplitudou přibližně 7,5 V. Signál musí být proměnný, jinak by kondenzátory nefungovaly. MOSFET zapojený jako invertor vytváří z tohoto signálu signál s opačnou amlitudou. Když je strana kondenzátoru u budiče v "nule", kondenzátor se nabije přes diodu z předchozího uzlu. Když budič přejde do "+9V", napětí uzlu se zvýší o 9V a náboj se přes další diodu předá do následujícího stupně. Diody fungují jako jednosměrné ventily a zabraňují zpětnému vybíjení. Každý stupeň tak zvýší napětí přibližně o asi 8V a výstupní napětí by teoreticky mělo být 50V-60V.
 
 Obrázek "schema_pozice_1" a "schema_pozice_2" ukazuje dvě polohy proudění proudu přes invertor (budič) a přímo z generátoru signálu. Jsou to screenshoty ze simulátoru.
 
+![Schéma pozice 1](SCHÉMATA/Schéma_pozice_1.png)
+![Schéma pozice 2](SCHÉMATA/Schéma_pozice_2.png)
 
 # Problém
 1. **objednal jsem pomalé diody na vysokofrekvenční obvod**
@@ -53,7 +55,7 @@ Obrázek "schema_pozice_1" a "schema_pozice_2" ukazuje dvě polohy proudění pr
 
 Změřím v praxi zapojení. Obvod nechám běžet několik sekund a poté voltmetrem změřím výstupní napětí na 6. stupni a na 13..
 
-Zjistil jsem, že na konci diody na 6. stupni je 51V což by zhruba odpovídalo počítaným ztrátam a přitom každá jeden kondenzátor obvodu přidá zhruba 7-8V viz graf.
+Zjistil jsem, že na konci diody na 6. stupni je 51V a na 13. stupni 100,9V což by zhruba odpovídalo počítaným ztrátam a přitom každá jeden kondenzátor obvodu přidá zhruba 7-8V viz graf.
 
 - na 13. stupni je 100,9V
 - na 11. stupni je 87V
@@ -68,8 +70,9 @@ Zjistil jsem, že na konci diody na 6. stupni je 51V což by zhruba odpovídalo 
 - na 0. stupni je 8,5V
 
 ![Graf porovnání](GRAF_porovnání.png)
+![13_101V](13_101V.jpeg)
 
-Mezi 0. a 1. není ale skok 8V podle předpokladu. Je tam 12,2V v realitě, ale v simulátoru 17,7V. Simulátor nepočítal s nepřímo úměrným zvětšování hodnoty napětí.
+**Mezi 0. a 1. není ale skok 8V podle předpokladu. Je tam 12,2V v realitě, ale v simulátoru 17,7V. Simulátor nepočítal s nepřímo úměrným zvětšování hodnoty napětí.**
 
 
 # Doplnění 
@@ -83,7 +86,7 @@ v složce „MĚŘENÍ" jsou fotky z měření každého stupně po 7. a poté 9
 
 Fotky schémat se nacházejí ve složce „SCHÉMATA"
 
-Doporučuji si projít všechny přiložené soubory
+**Doporučuji si projít všechny přiložené soubory**
 
 
 # Úpravy 
