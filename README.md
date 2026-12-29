@@ -7,7 +7,7 @@ Autor: Jirsa Tomáš
 Chtěl bych vytvořit zhruba 60V na 6. stupni (a dodatečně jako experiment na 12. až 13. stupni 100V) z 9V baterie pomocí obvodu zvaného Cockcroft-Waltonův násobič s invertorem.
 Cílem je se zlepšit v navrhování schémat, čtení schémat, zapojení podle schématu, práce se simulátorem a měření.
 
-**schémata jsou jen do 6. stupně, protože hlavní cíl je demonstrovat funkci na 6. stupni násobiče. 13. stupeň je jen zajímavost a není určen k podkladu pro hodnocení.**
+**SCHÉMATA JSOU JEN DO 6. STUPNĚ, PROTOŽE HLAVNÍ CÍL JE DEMONSTROVAT FUNKCI NÁSOBIČE NA 6. STUPNI. 13. STUPEŇ JE JEN ZAJÍMAVOST A NENÍ URČEN K PODKLADU PRO HODNOCENÍ TEDY NEJSOU ZNÁZORNĚNY NA SCHÉMATECH.**
 
 
 # Postup 
@@ -71,7 +71,7 @@ Mezi 0. a 1. není ale skok 8V podle předpokladu. Je tam 12,2V v realitě, ale 
 
 soubor „falstad_kod_schema.txt" lze importovat do programu [https://www.falstad.com/circuit/](https://www.falstad.com/circuit/) a zkusit tím teorii přiložil jsem i přímo odkaz na zapojení (nevím jestli bude fungovat dlouhodobě)
 - odkaz na simulátor: [https://www.falstad.com/s.py?s=oofTxT](https://www.falstad.com/s.py?s=oofTxT)
-- schémata jsou jen do 6. stupně, protože hlavní cíl je demonstrovat funkci na 6. stupni. 13. stupeň je jen zajímavost a není určen k podkladu pro hodnocení.
+
 
 v složce „MĚŘENÍ" jsou fotky z měření každého stupně po 7. a poté 9.;11.;13.
 - fotky se jmenují X_Y přičemž X je kolikátý je to stupeň a Y je naměřená hodnota ve V. Je to pro kontrolu a utvoření grafu.
