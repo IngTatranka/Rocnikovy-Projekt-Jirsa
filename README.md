@@ -81,7 +81,7 @@ Fotky schémat se nacházejí ve složce „SCHÉMATA"
 
 # Úpravy 
 
-**(changelog 1.1 29.12.2026)**
+**Changelog 1.1 29.12.2026**
 
 - zvětšení stupně násobení z 6 na 13 a měřil napění na 13. stupní jako maximální (100,9V). Pro projekt je to pouze pro lepší pochopení, stále je hlavní cíl měření a demonstrace na 6. stupni.
 - nový měřící přístroj ve funkci voltmetru
