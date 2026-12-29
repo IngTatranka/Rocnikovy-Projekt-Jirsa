@@ -7,7 +7,7 @@ Autor: Jirsa Tomáš
 Chtěl bych vytvořit zhruba 60V na 6. stupni (a dodatečně jako experiment na 12. až 13. stupni 100V) z 9V baterie pomocí obvodu zvaného Cockcroft-Waltonův násobič s invertorem.
 Cílem je se zlepšit v navrhování schémat, čtení schémat, zapojení podle schématu, práce se simulátorem a měření.
 
-**SCHÉMATA JSOU JEN DO 6. STUPNĚ, PROTOŽE HLAVNÍ CÍL JE DEMONSTROVAT FUNKCI NÁSOBIČE NA 6. STUPNI. 13. STUPEŇ JE JEN ZAJÍMAVOST A NENÍ URČEN K PODKLADU PRO HODNOCENÍ TEDY NEJSOU ZNÁZORNĚNY NA SCHÉMATECH.**
+![Upozornění](Upozornění.webp)
 
 
 # Postup 
