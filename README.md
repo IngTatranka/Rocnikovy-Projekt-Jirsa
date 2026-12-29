@@ -102,6 +102,6 @@ Fotky schémat se nacházejí ve složce „SCHÉMATA"
 
 [4]ANTHROPIC. Claude San Francisco: Anthropic, 2026 [cit. 2026-12-15]. Použito pro tvorbu a kontrolu schémat. Dostupné z: [https://claude.ai/](https://claude.ai/)
 
-[5]GOOGLE. Gemini. [cit. 2026-12-15]. Použito pro pomocné výpočty. Dostupné z: [https://gemini.google.com/](https://gemini.google.com/)
+[5]GOOGLE. Gemini. [cit. 2026-12-15]. Použito pro pomocné výpočty a graf. Dostupné z: [https://gemini.google.com/](https://gemini.google.com/)
 
 [6]GITHUB, INC. GitHub. Online. © 2026. [cit. 2026-12-15] Dostupné z: [https://github.com/](https://github.com/).
