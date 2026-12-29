@@ -4,9 +4,11 @@ Autor: Jirsa Tomáš
 # Úvaha a cíl
 
 **V tomto projektu chci ověřit teorii v simulátoru a postavit vlastní obvod a změřit jeho výstupní hodnoty**
-Chtěl bych vytvořit zhruba 60V na 6. stupni a na 12. až 13. stupni 100V z 9V baterie pomocí obvodu zvaného Cockcroft-Waltonův násobič s invertorem
+Chtěl bych vytvořit zhruba 60V na 6. stupni (a dodatečně jako experiment na 12. až 13. stupni 100V) z 9V baterie pomocí obvodu zvaného Cockcroft-Waltonův násobič s invertorem.
+Cílem je se zlepšit v navrhování schémat, čtení schémat, zapojení podle schématu, práce se simulátorem a měření.
 
-Mým cílem je se zlepšit v navrhování schémat, čtení schémat, zapojení podle schématu, práce se simulátorem a měření.
+**schémata jsou jen do 6. stupně, protože hlavní cíl je demonstrovat funkci na 6. stupni násobiče. 13. stupeň je jen zajímavost a není určen k podkladu pro hodnocení.**
+
 
 # Postup 
 1. shlédnout video o teorii fungování obvodu na youtube
@@ -62,13 +64,14 @@ Zjistil jsem, že na konci diody na 6. stupni je 51V což by zhruba odpovídalo 
 - na 1. stupni je 12,2V
 - na 0. stupni je 8,5V
 
-Mezi 0. a 1. není ale skok 8V podle předpokladu.
+Mezi 0. a 1. není ale skok 8V podle předpokladu. Je tam 12,2V v realitě, ale v simulátoru 17,7V. Simulátor nepočítal s nepřímo úměrným zvětšování hodnoty napětí.
 
 
 # Doplnění 
 
 soubor „falstad_kod_schema.txt" lze importovat do programu [https://www.falstad.com/circuit/](https://www.falstad.com/circuit/) a zkusit tím teorii přiložil jsem i přímo odkaz na zapojení (nevím jestli bude fungovat dlouhodobě)
 - odkaz na simulátor: [https://www.falstad.com/s.py?s=oofTxT](https://www.falstad.com/s.py?s=oofTxT)
+- schémata jsou jen do 6. stupně, protože hlavní cíl je demonstrovat funkci na 6. stupni. 13. stupeň je jen zajímavost a není určen k podkladu pro hodnocení.
 
 v složce „MĚŘENÍ" jsou fotky z měření každého stupně po 7. a poté 9.;11.;13.
 - fotky se jmenují X_Y přičemž X je kolikátý je to stupeň a Y je naměřená hodnota ve V. Je to pro kontrolu a utvoření grafu.
