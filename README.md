@@ -80,7 +80,7 @@ Zjistil jsem, že na konci diody na 6. stupni je 51V a na 13. stupni 100,9V což
 
 # Doplnění 
 
-soubor „falstad_kod_schema.txt" lze importovat do programu [https://www.falstad.com/circuit/](https://www.falstad.com/circuit/) a zkusit tím teorii přiložil jsem i přímo odkaz na zapojení (nevím jestli bude fungovat dlouhodobě)
+soubor „falstad_kod_schema.txt" lze importovat do programu [https://www.falstad.com/circuit/](https://www.falstad.com/circuit/) a zkusit tím teorii. Vložil jsem i přímo odkaz na zapojení (nevím jestli bude fungovat dlouhodobě)
 - odkaz na simulátor: [https://www.falstad.com/s.py?s=oofTxT](https://www.falstad.com/s.py?s=oofTxT)
 
 
