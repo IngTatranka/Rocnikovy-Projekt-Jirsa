@@ -75,7 +75,7 @@ Zjistil jsem, že na konci diody na 6. stupni je 51V a na 13. stupni 100,9V což
 
 **Mezi 0. a 1. není ale skok 8V podle předpokladu. Je tam 12,2V v realitě, ale v simulátoru 17,7V. Simulátor nepočítal s nepřímo úměrným zvětšování hodnoty napětí.**
 
-**Pod dohledem zákonných zástupců bylo profesionálně provedeno testování na zletilé osobě jestli obvod dá ránu. NEDÁ**
+**Pod dohledem zákonných zástupců bylo profesionálně provedeno testování na zletilé osobě, jestli obvod dá ránu. NEDÁ**
 
 
 # Doplnění 
